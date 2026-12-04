@@ -15,6 +15,7 @@ title: Projects
 - Independent research on accelerating deep learning inference in collaboration with [Prometheus Laboratory](https://prometheus.di.uniroma1.it/)
 - Proved theoretical limitation of residual number system on model quantization for faster inference on IEEE 754 FP32.
 - Identified future research direction for integer-based inference acceleration and parallel routing.
+- My work: https://github.com/Baccano01/Residue-Number-System-Quantization
 
 ## Practical CNN-based Single AP Indoor Positioning via Time Series CSI Phase Images: An Investigation into VAE Synthetic CSI Phase Images Viability
 **Status:** In preparation for paper submission (public repo soon).
