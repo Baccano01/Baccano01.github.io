@@ -7,14 +7,14 @@ title: Projects
 # Projects
 
 
-## High-Performance & Distributed Deep Learning
-**Status**: Ongoing.
+## High-Performance Machine Learning Inference
+**Status**: Completed.
 
-**Stack:** C++, PyTorch, CUDA, MPI
+**Stack:** LaTex and Thinking.
 
-- Independent research on accelerating deep learning training in collaboration with [Prometheus Laboratory](https://prometheus.di.uniroma1.it/)
-- Mitigating distributed deep learning bottleneck by reducing communication overhead and maximizing GPU utilization.
-- Application of knowledge and skills from current MSc courses.
+- Independent research on accelerating deep learning inference in collaboration with [Prometheus Laboratory](https://prometheus.di.uniroma1.it/)
+- Proved theoretical limitation of residual number system on model quantization for faster inference on IEEE 754 FP32.
+- Identified future research direction for integer-based inference acceleration and parallel routing.
 
 ## Practical CNN-based Single AP Indoor Positioning via Time Series CSI Phase Images: An Investigation into VAE Synthetic CSI Phase Images Viability
 **Status:** In preparation for paper submission (public repo soon).
